@@ -1,0 +1,16 @@
+﻿ID,Reference,Topic,Priority,Reason for classification,Review status
+S01,Ren et al. (2026),Humanoid mobile manipulation; industrial part sorting,Core,Direct humanoid manufacturing system; mobility + manipulation,Abstract/first page checked
+S02,Pajak & Pajak (2021),Mobile humanoid manipulation and motion planning,Core,"Industrial task planning, collision avoidance, mobility",Abstract checked
+S03,Malik et al. (2024),Humanoid integration in assembly cell,Core,Manufacturing integration concept; simulation context,RIS abstract checked; PDF text extraction unavailable
+S04,Dhanda et al. (2025),Manufacturing HRC / Industry 5.0 review,Core,"Broad evidence on collaboration, integration and challenges",Abstract/first page checked
+S05,Matheson et al. (2019),Manufacturing HRC review,Core,Foundational conventional cobot/HRC baseline,Abstract/first page checked
+S06,Soori et al. (2024),CNC robot automation review,Core,Direct CNC task and specialist automation comparison,Abstract/first page checked
+P01,Ali & Selim (2026),Humanoid tactile sensing,Supporting,"Grasping, tactile feedback, physical interaction",Abstract/first page checked
+P02,Asif et al. (2025),Robot manufacturing cell configuration,Supporting,Cell integration and reconfiguration,Abstract/first page checked
+P03,Dobrovoczki et al. (2024),Flexible manufacturing layout planning,Supporting,Spatial and layout feasibility,Abstract/first page checked
+P04,Kekshin et al. (2025),Industrial/collaborative/humanoid robot cooperation,Supporting,Conceptual mixed-robot environment context,Abstract/intro checked
+P05,Lowe et al. (2023),Automation safety/ergonomics case studies,Supporting,Ergonomics and safety motivation; not humanoid-specific,Abstract checked
+P06,Lim et al. (2025),CNC technology review,Supporting,CNC/digital manufacturing background,RIS abstract checked
+P07,Chi et al. (2025),Humanoid welding vision/path planning review,Supporting,Specialised vision/manipulation example; not CNC case-specific,Abstract/first page checked
+O01,Goodwin & Saldaña (2023),Vision-based robot-CNC localisation in WAAM hybrid manufacturing,Optional,Narrow robot-CNC vision localisation; not humanoid-specific,Abstract available online; full text inaccessible
+D01,Malik et al. (2024) duplicate record,Same DOI as S03,Duplicate,Do not count as separate paper,Duplicate DOI identified

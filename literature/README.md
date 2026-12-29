@@ -1,49 +1,41 @@
-# Literature Review
+# Literature Review – Humanoid Robots in Manufacturing
 
-## Purpose
+This folder contains the literature records and review notes for the project:
 
-This folder contains the scientific literature and supporting publications reviewed for the project *Humanoid Robots in Manufacturing*.
+**Research question:** Under which conditions can humanoid robots provide meaningful advantages over human operation and conventional automation in existing manufacturing environments, and how can these conditions be assessed through a reference design applied to an existing CNC cell?
 
-The literature review investigates the potential role of humanoid robots in existing manufacturing environments. Particular attention is given to material handling, machine interaction, quality inspection, human–robot collaboration, conventional automation and industrial integration.
+## How to use this folder
 
-The aim is to identify demonstrated capabilities, technical limitations and research gaps that can support the development of a humanoid suitability assessment framework.
+- `selected_papers/` contains the core papers that should be read and critically reviewed first.
+- `supporting_papers/` contains useful papers for specific parts of the argument, but they should not dominate the report.
+- `excluded_or_optional/` contains papers that are relevant only in a narrow or indirect way, plus duplicate bibliographic records.
+- `literature_selection_matrix.csv` records the reason for each selection and its current review status.
+- Each paper note distinguishes what is supported by the available abstract/metadata from questions that still require full-text review.
 
-## Folder Organisation
+## Important review rule
 
-### selected_papers/
+A paper is **not fully reviewed** just because its abstract or bibliographic record has been checked. Update each note after reading the full paper. Add exact page/section references for any claim used in the report. Do not write a claim in the report unless its evidence can be traced to a paper and page.
 
-Contains publications identified as directly relevant to the research question or to specific technical aspects of the proposed study.
+## Copyright and repository practice
 
-Each selected publication is assigned a reference ID (S01, S02, etc.) and documented through an individual paper note and the literature review matrix.
+Do not upload publisher PDFs to a public GitHub repository unless the licence or publisher terms explicitly allow it. Keep the PDFs in your private reference manager or university storage. The Markdown notes, bibliographic metadata, your own summaries, and links/DOIs can be stored here. Check the licence before sharing any accepted manuscript.
 
-### background_papers/
+## Suggested review status values
 
-Contains additional publications used to establish the broader research context.
+- `Metadata checked`
+- `Abstract reviewed`
+- `Full text reviewed`
+- `Evidence extracted`
+- `Not accessible`
+- `Duplicate record`
 
-These publications cover manufacturing automation, CNC technology, industrial robotics, human–robot collaboration, safety and related technologies.
+## Priority reading order
 
-Background papers are used where they provide relevant context or support a specific argument.
+1. Ren et al. (2026) – direct humanoid mobile manipulation in manufacturing.
+2. Pajak & Pajak (2021) – mobile humanoid manipulation and industrial task planning.
+3. Malik et al. (2024) – humanoid integration in an assembly-cell scenario.
+4. Dhanda et al. (2025) – broad manufacturing HRC opportunities and limitations.
+5. Matheson et al. (2019) – foundational HRC review and comparison context.
+6. Soori et al. (2024) – CNC automation alternatives and task coverage.
 
-## Literature Review Matrix
-
-`Humanoid_CNC_Literature_Review_Matrix.xlsx` provides a structured overview of the reviewed publications.
-
-It records bibliographic information, research objectives, methodologies, main findings, limitations and relevance to the project.
-
-## Evidence and Referencing
-
-Research statements in project documents should be supported by traceable scientific publications, official standards or documented case-study observations.
-
-The literature review distinguishes between:
-
-- Findings demonstrated experimentally.
-- Findings reported in review papers.
-- Industrial pilot demonstrations.
-- Manufacturer-reported specifications.
-- Engineering assessments developed within this project.
-
-The original reference exports are retained in RIS format for bibliographic management.
-
-## Review Status
-
-The literature classification and critical assessment are ongoing. Paper relevance may be revised as the research question and evidence base are further developed.
+These six form a starting core, not a final claim that all six are equally strong. Their full methods, evidence, limitations and relevance must be checked before the final report.
