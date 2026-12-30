@@ -1,41 +1,61 @@
-# Literature Review – Humanoid Robots in Manufacturing
+# Literature
 
-This folder contains the literature records and review notes for the project:
+This folder contains only the eight sources currently presented in the research progress document. They are organised into the same two sections used in that document. The first section contains four existing academic sources from the initial literature collection. The second contains four supplementary sources identified during the subsequent research.
 
-**Research question:** Under which conditions can humanoid robots provide meaningful advantages over human operation and conventional automation in existing manufacturing environments, and how can these conditions be assessed through a reference design applied to an existing CNC cell?
+## 1. Evidence from the literature
 
-## How to use this folder
+These four existing sources provide the initial evidence base for the research.
 
-- `selected_papers/` contains the core papers that should be read and critically reviewed first.
-- `supporting_papers/` contains useful papers for specific parts of the argument, but they should not dominate the report.
-- `excluded_or_optional/` contains papers that are relevant only in a narrow or indirect way, plus duplicate bibliographic records.
-- `literature_selection_matrix.csv` records the reason for each selection and its current review status.
-- Each paper note distinguishes what is supported by the available abstract/metadata from questions that still require full-text review.
+### 1.1 Ren et al. (2026) — Physical humanoid demonstration
+**Toward Deployable Humanoid Mobile Manipulation in Industrial Manufacturing: System Integration and Part-Sorting Validation**
 
-## Important review rule
+The paper presents an integrated mobile-manipulation system for humanoid robots and evaluates it on industrial part-sorting tasks. It is relevant to the combined requirements of mobility, perception, navigation and manipulation. It does not validate a humanoid in the Hochschule Harz CNC cell or establish that a humanoid is preferable to conventional automation for our tasks.
 
-A paper is **not fully reviewed** just because its abstract or bibliographic record has been checked. Update each note after reading the full paper. Add exact page/section references for any claim used in the report. Do not write a claim in the report unless its evidence can be traced to a paper and page.
+### 1.2 Ali and Selim (2026) — Physical humanoid demonstration
+**Design and integration of a multi-axial tactile sensor for dexterous manipulation by humanoid robots for industrial applications**
 
-## Copyright and repository practice
+The paper describes the design and integration of a multi-axial tactile sensor into a humanoid robot and reports industrial machine-interaction tasks, including CNC-machine and lathe operation. It is relevant to contact sensing and dexterous manipulation. It should not be treated as evidence of independent factory deployment or general industrial readiness.
 
-Do not upload publisher PDFs to a public GitHub repository unless the licence or publisher terms explicitly allow it. Keep the PDFs in your private reference manager or university storage. The Markdown notes, bibliographic metadata, your own summaries, and links/DOIs can be stored here. Check the licence before sharing any accepted manuscript.
+### 1.3 Malik et al. (2024) — Simulation/concept study
+**Intelligent Humanoid Robots in Manufacturing: Addressing the Worker Shortage and Skill Gaps in Assembly Cells**
 
-## Suggested review status values
+The paper explores a humanoid-manufacturing concept using an assembly-cell case and simulation. It provides context for humanoid integration and highlights the need to compare humanoids with conventional robotic arms and assess economic returns. Its simulation results are not equivalent to a physical production deployment.
 
-- `Metadata checked`
-- `Abstract reviewed`
-- `Full text reviewed`
-- `Evidence extracted`
-- `Not accessible`
-- `Duplicate record`
+### 1.4 Asif et al. (2025) — Conventional robotics and manufacturing-cell configuration
+**Rapid and automated configuration of robot manufacturing cells**
 
-## Priority reading order
+The paper investigates skill-based and automated configuration of robot manufacturing cells. It is relevant to modularity, task/skill structures and reconfigurable manufacturing. Its findings concern conventional robot manufacturing cells; transfer to humanoid systems remains to be established.
 
-1. Ren et al. (2026) – direct humanoid mobile manipulation in manufacturing.
-2. Pajak & Pajak (2021) – mobile humanoid manipulation and industrial task planning.
-3. Malik et al. (2024) – humanoid integration in an assembly-cell scenario.
-4. Dhanda et al. (2025) – broad manufacturing HRC opportunities and limitations.
-5. Matheson et al. (2019) – foundational HRC review and comparison context.
-6. Soori et al. (2024) – CNC automation alternatives and task coverage.
+## 2. Supplementary research and provisional gap
 
-These six form a starting core, not a final claim that all six are equally strong. Their full methods, evidence, limitations and relevance must be checked before the final report.
+These four supplementary sources broaden the context beyond the initial literature collection. The first two are academic research sources; BMW and Siemens are industry-reported examples and should be identified as such.
+
+### 2.1 Nandagopal et al. (2025) — Academic research
+The research evaluates a robot-mounted imaging system for inspection of complex geometries through simulation and experiments. It is relevant to multi-view visual inspection, while also showing why inspection capability alone does not establish a need for a humanoid: a conventional robot arm may provide similar viewpoints.
+
+**Review note:** The full title, publication venue and DOI were not stated in the supplied research progress document. Verify these details against the original publication before adding a formal citation to the report.
+
+### 2.2 Tran et al. (2025) — Academic research/data source
+The research introduces the VNWoodKnot dataset, comprising 1,515 industrial wood images covering live knots, dead knots and knot-free surfaces. It may provide a starting point for offline visual-inspection research. The dataset's images and labels may not match the Hochschule Harz workpieces or their acceptance criteria.
+
+**Review note:** The full title, publication venue and DOI were not stated in the supplied research progress document. Verify these details against the original publication before adding a formal citation to the report.
+
+### 2.3 BMW Group (27 February 2026) — Industry-reported case
+BMW reports a humanoid-robot pilot in Spartanburg and plans for multifunctional humanoid use in Leipzig. This is evidence of industrial interest and reported pilot activity, not independent comparative evidence that humanoids outperform conventional automation.
+
+### 2.4 Siemens (16 April 2026) — Industry-reported case
+Siemens reports autonomous tote-handling tests using a wheeled humanoid at an electronics factory. This example is relevant when considering wheeled as well as legged humanoid platforms. Reported performance figures should be attributed to Siemens and not presented as measurements from this project.
+
+## Provisional research gap
+
+The sources reviewed so far provide evidence of individual humanoid capabilities and selected industrial pilot activities. However, the current evidence offers limited comparative insight into when a multi-role humanoid operator provides meaningful advantages over human operation and conventional automation in an existing manufacturing cell. In particular, the relationship between task requirements, alternative automation solutions, safety, and production-data integration needs further structured assessment.
+
+This is a provisional gap. The literature search and screening process must be completed before claiming that the gap is novel or that no existing framework addresses it.
+
+## Scope and evidence cautions
+
+- The four sources in Section 1 are the selected existing sources from the research progress document.
+- The four sources in Section 2 are supplementary research and industry examples from that document.
+- BMW and Siemens are industry sources, not peer-reviewed academic papers.
+- Descriptions above are concise working summaries. Consult and cite the original sources before using detailed claims in the final report.
+- No additional papers or separate literature categories are included in this folder.
