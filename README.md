@@ -71,7 +71,7 @@ The purpose is to evaluate the suitability of humanoid applications in a real ma
 
 ## Repository Structure
 
-- `Prentation/` 
+- `Presentation/` 
 - `literature/` - Scientific publications, literature review matrix and research notes.
 - `industrial_applications/` - Manufacturing use cases and application examples.
 - `cnc_requirements/` – CNC cell observations, process descriptions and operator task analysis.
